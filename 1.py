@@ -1,1 +1,1 @@
-print("my name is vaishu")
+print("VAishnavi's resume updated successfully")
